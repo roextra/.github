@@ -4,12 +4,12 @@
 
 # RoExtra
 
-**More tools for the Roblox website. Free and open source.**
+**More tools for the Roblox website. Free, and the code is public.**
 
 [![Add to Chrome](https://img.shields.io/badge/Add_to_Chrome-free-e5342b?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/roxtra/jijpigeakdiobafpghigddhcjolfeheh)
 
 [![Latest release](https://img.shields.io/github/v/release/roextra/roextra?label=release&color=e5342b)](https://github.com/roextra/roextra/releases/latest)
-[![Licence: GPL-3.0](https://img.shields.io/badge/licence-GPL--3.0-555)](https://github.com/roextra/roextra/blob/main/LICENSE)
+[![Licence: MIT, no selling](https://img.shields.io/badge/licence-MIT%2C%20no%20selling-555)](https://github.com/roextra/roextra/blob/main/LICENSE)
 
 [Code](https://github.com/roextra/roextra) · [Install](https://github.com/roextra/roextra#install) · [Features](https://github.com/roextra/roextra#features) · [Privacy](https://github.com/roextra/roextra/blob/main/PRIVACY.md) · [Report a bug](https://github.com/roextra/roextra/issues)
 
